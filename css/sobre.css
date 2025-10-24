@@ -1,0 +1,71 @@
+p{
+    padding: 0 45px;
+    font-family: serif;
+    text-align: justify;
+    text-indent: 15px;
+    
+}
+
+h1{
+    background-image: url(../img/sobre-background.jpg);
+    border: 1px solid;
+    padding: 10px;
+}
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif[];
+    color: #333333;
+    margin-left: auto;
+    margin-right: auto;
+    width: 940px;
+}
+
+h2 {
+    border-bottom: 2px solid #333333;
+}
+
+
+
+figure {
+    text-align: center;
+    background-color: #f2eded;
+    border: 1px #333333 solid;
+    padding: 15px;
+    margin: 30px;
+    margin-top: 10px;
+}
+
+
+figcaption {
+    font-style: italic
+}
+
+#diferenciais {
+    border-bottom: 2px dashed #333333;
+}
+
+#centro-distribuicao {
+    margin-left: auto;
+    margin-right: auto;
+    width: 550px;
+}
+
+h3 {
+    background-color: #f2eded;
+}
+
+#rodape {
+    color: #777;
+    padding: 30px 0;
+    margin: 30px 0;
+}
+
+#rodape img {
+    margin-right: 30px;
+    vertical-align: middle;
+    width: 94px;
+}
+
+#fig-familia-pelho {
+    float: right;
+    margin: 0 0 10px 10px
+}
